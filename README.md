@@ -37,7 +37,9 @@ source langgraph_env1/bin/activate
 # Install Packages
 
 pip install langgraph python-dotenv
+
 pip install langchain langchain-groq
+
 pip install -U "psycopg[binary,pool]" langgraph-checkpoint-postgres
 ---
 
